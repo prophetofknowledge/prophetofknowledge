@@ -1,16 +1,15 @@
-## Hi there 👋
+## <img width="735" height="337" alt="-5257988875068581332_120" src="https://github.com/user-attachments/assets/23fe9c02-83c1-4372-820f-2a762cc74f33" />
 
-<!--
-**prophetofknowledge/prophetofknowledge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ㅤㅤㅤㅤᧁ𐑾ᰰ᜔࣮ࣳꫀꫀ𝚝ᤡۣ֔ۧ҄҄᪲į𝚗۪۪ۣܳٗ֗ᧁ𝚂
+
+
+╰┈  .𝐦𝑎i𝑣𐇽ܵ𝛐𑪍 𝛐r ᮫᮫𝑣𐇽ܵ𝑎ࣲn𝑖𝑙ۢ𑪍𝑙ۢ𑪍𝑎ࣲ  ꯴ 17 𝑦.𝛐𑪍. || .𝑡ֺ𝒉ִ݃𝑒y / 𝑡ֺ𝒉ִ݃𝑒𝐦⃪࣫  
+       
+
+  > .B𝓟D Wꫀį𐑾ᰰ᜔࣮ࣳd𑄈⵿ 𝞈į𝚝ᤡۣ֔ۧ҄҄᪲ḣ Bįթ𑄈⵿ℓ𐐼𐑾ᰰ᜔࣮ࣳ  
+
+
+
+## > .I 𝗅𝗈𐇽v℮۪ ʏ۪𝗈𐇽ur f𝚞𝖼ꨲᤢ𝗄ܸ۟ıࠥ𝛈‌۟𝔤 m𝗈ؙ𐇽n℮۪ʏ۪ ʏ۪𝗈𐇽u wanna touch mʏ۪ 𝖻ܹ𝗈ؙ𐇽𝖽ִ۟ʏ۪
