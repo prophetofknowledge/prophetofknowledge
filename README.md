@@ -4,6 +4,6 @@
 
 
  ㅤㅤㅤㅤ
-.maivo or julian // 17 y.o. ≥ they them
+.maivo or julian // 23 y.o. ≥ they them
 
   > .bpd weirdo with bipolar disorder
